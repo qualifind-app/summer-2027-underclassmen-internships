@@ -136,6 +136,7 @@ These postings mention freshmen or sophomores without a clear rule, for example 
 | General Matter | Summer 2027 Internship - Architectural Engineering | Los Angeles, CA | Check wording | Check wording | – | 2026-08-26 | [Apply](https://job-boards.greenhouse.io/generalmatter/jobs/5377117008) |
 | General Matter | Summer 2027 Internship - Environmental, Health & Safety (EHS) | Los Angeles, CA | Check wording | Check wording | – | 2026-08-26 | [Apply](https://job-boards.greenhouse.io/generalmatter/jobs/5376633008) |
 | General Matter | Summer 2027 Internship - Electrical Engineering (Buildings) | Los Angeles, CA | Check wording | Check wording | – | 2026-08-20 | [Apply](https://job-boards.greenhouse.io/generalmatter/jobs/5376639008) |
+| General Matter | Summer 2027 Internship - Manufacturing Engineering | Los Angeles, CA | Check wording | Check wording | – | 2026-08-20 | [Apply](https://job-boards.greenhouse.io/generalmatter/jobs/5376060008) |
 
 ## How this list works
 
