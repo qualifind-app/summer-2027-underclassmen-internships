@@ -1,0 +1,34 @@
+name: Refresh list
+on:
+  schedule:
+    - cron: "23 */6 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: refresh
+  cancel-in-progress: false
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch the latest list from Qualifind
+        shell: bash
+        run: |
+          set -euo pipefail
+          curl -fsSL --retry 3 --max-time 60 "https://app.qualifind.workers.dev/feeds/github-readme.md" -o new.md
+          test "$(wc -c < new.md)" -gt 2000
+          grep -q '^# Summer 2027 Internships' new.md
+          if cmp -s <(grep -v '^_Last refreshed' new.md) <(grep -v '^_Last refreshed' README.md); then
+            echo "No change in postings; nothing to commit."
+            rm new.md
+            exit 0
+          fi
+          mv new.md README.md
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          git commit -m "Refresh list"
+          git push
