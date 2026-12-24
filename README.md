@@ -6,7 +6,7 @@ Freshman internships and sophomore internships in the US for Summer 2027: open p
 
 | Section | Postings |
 |---|---|
-| [Freshman internships: class-year rule open to current freshmen](#freshman-internships-summer-2027) | 26 |
+| [Freshman internships: class-year rule open to current freshmen](#freshman-internships-summer-2027) | 23 |
 | [Sophomore internships: class-year rule open to current sophomores](#sophomore-internships-summer-2027) | 70 |
 | [Class-year wording needs a closer read](#class-year-wording-needs-a-closer-read) | 9 |
 
@@ -36,9 +36,6 @@ Class-year rule open to current freshmen. The posting's class-year wording names
 | Fanatics Collectibles | Summer 2027 Intern - User Acquisition Intern - Fanatics Collect | New York, NY, United States | Yes, stated | Yes, stated | – | 2026-11-20 | [Apply](https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4515611009) |
 | Fanatics Collectibles | Summer 2027 Internship - Manufacturing Planning & Analytics Intern | Sunnyvale, TX, United States | Yes, stated | Yes, stated | – | 2026-11-15 | [Apply](https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4507789009) |
 | Crest Operations | Beta Engineering Summer 2027 Internship | Pineville, Louisiana | Yes, stated | Yes, stated | – | 2026-09-09 | [Apply](https://jobs.lever.co/crestoperations/776e2e50-9c77-41d7-9c51-05cd1075f2ab) |
-| Stoke Space | Summer 2027 Internship - Engineering | Cape Canaveral, Florida; Kent, Washington; Moses Lake, Washington | Yes, stated | Yes, stated | US citizenship, residency or clearance wording | 2026-09-01 | [Apply](https://job-boards.greenhouse.io/stokespacetechnologies/jobs/6175828004) |
-| Stoke Space | Summer 2027 Internship - Operations | Kent, Washington | Yes, stated | Yes, stated | US citizenship, residency or clearance wording | 2026-09-01 | [Apply](https://job-boards.greenhouse.io/stokespacetechnologies/jobs/6176785004) |
-| Stoke Space | Summer 2027 Internship - Software | Kent, Washington | Yes, stated | Yes, stated | US citizenship, residency or clearance wording | 2026-09-01 | [Apply](https://job-boards.greenhouse.io/stokespacetechnologies/jobs/6176786004) |
 | SpaceX | Summer 2027 Business Operations Internship/Co-op | Flexible - Any SpaceX Site | Yes, stated | Yes, stated | GPA requirement stated; US citizenship, residency or clearance wording | 2026-08-03 | [Apply](https://boards.greenhouse.io/spacex/jobs/8621771002?gh_jid=8621771002) |
 | SpaceX | Summer 2027 Civil Engineering Internship | Flexible - Any SpaceX Site | Yes, stated | Yes, stated | GPA requirement stated; US citizenship, residency or clearance wording | 2026-08-03 | [Apply](https://boards.greenhouse.io/spacex/jobs/8636144002?gh_jid=8636144002) |
 | SpaceX | Summer 2027 Engineering Internship/Co-op | Flexible - Any SpaceX Site | Yes, stated | Yes, stated | GPA requirement stated; US citizenship, residency or clearance wording | 2026-08-03 | [Apply](https://boards.greenhouse.io/spacex/jobs/8621740002?gh_jid=8621740002) |
