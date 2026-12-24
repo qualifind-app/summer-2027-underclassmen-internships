@@ -1,20 +1,20 @@
 # Summer 2027 Internships for College Freshmen and Sophomores (US)
 
-Open US internships for Summer 2027 whose own class-year rule mentions current college freshmen or sophomores, grouped by what that rule says. A bot refreshes this list every 6 hours from [Qualifind](https://app.qualifind.workers.dev/?ref=gh)'s public index of about 10,000 company job boards. Closed postings drop off at the next refresh.
+Freshman internships and sophomore internships in the US for Summer 2027: open postings whose own class-year rule mentions current college freshmen or sophomores, grouped by what that rule says. A bot refreshes this list every 6 hours from [Qualifind](https://app.qualifind.workers.dev/?ref=gh)'s public index of about 10,000 company job boards. Closed postings drop off at the next refresh.
 
 **Freshman or sophomore?** Check every open posting against your own graduation year, major and work authorization in the free [Qualifind checker](https://app.qualifind.workers.dev/?ref=gh), or browse [all Summer 2027 internships in the US](https://app.qualifind.workers.dev/internships/summer-2027?ref=gh). New to the jargon? A "rising junior" is a student who is a sophomore now ([explainer](https://app.qualifind.workers.dev/guides/what-does-rising-junior-mean?ref=gh)).
 
 | Section | Postings |
 |---|---|
-| [Class-year rule open to current freshmen](#class-year-rule-open-to-current-freshmen) | 26 |
-| [Class-year rule open to current sophomores](#class-year-rule-open-to-current-sophomores) | 70 |
+| [Freshman internships: class-year rule open to current freshmen](#freshman-internships-summer-2027) | 26 |
+| [Sophomore internships: class-year rule open to current sophomores](#sophomore-internships-summer-2027) | 70 |
 | [Class-year wording needs a closer read](#class-year-wording-needs-a-closer-read) | 9 |
 
-_Last refreshed: 2026-12-23 (UTC)._
+_Last refreshed: 2026-12-24 (UTC)._
 
-## Class-year rule open to current freshmen
+## Freshman internships, Summer 2027
 
-The posting's class-year wording names freshmen, first-year students or rising sophomores as eligible or preferred. Other requirements still apply.
+Class-year rule open to current freshmen. The posting's class-year wording names freshmen, first-year students or rising sophomores as eligible or preferred. Other requirements still apply.
 
 | Company | Role | Location | Current freshmen | Current sophomores | Other stated requirements | Posted | Apply |
 |---|---|---|---|---|---|---|---|
@@ -45,9 +45,9 @@ The posting's class-year wording names freshmen, first-year students or rising s
 | SpaceX | Summer 2027 Silicon Engineering Internship/Co-op | Flexible - Any SpaceX Site | Yes, stated | Yes, stated | GPA requirement stated; US citizenship, residency or clearance wording | 2026-08-03 | [Apply](https://boards.greenhouse.io/spacex/jobs/8621763002?gh_jid=8621763002) |
 | SpaceX | Summer 2027 Software Engineering Internship/Co-op | Flexible - Any SpaceX Site | Yes, stated | Yes, stated | GPA requirement stated; US citizenship, residency or clearance wording | 2026-08-03 | [Apply](https://boards.greenhouse.io/spacex/jobs/8621757002?gh_jid=8621757002) |
 
-## Class-year rule open to current sophomores
+## Sophomore internships, Summer 2027
 
-The wording names sophomores, second-year students or rising juniors. "Check wording" in the freshman column means the rule may or may not leave room for freshmen.
+Class-year rule open to current sophomores. The wording names sophomores, second-year students or rising juniors. "Check wording" in the freshman column means the rule may or may not leave room for freshmen.
 
 | Company | Role | Location | Current freshmen | Current sophomores | Other stated requirements | Posted | Apply |
 |---|---|---|---|---|---|---|---|
