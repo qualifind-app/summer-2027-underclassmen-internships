@@ -1,8 +1,10 @@
 # Summer 2027 Internships for College Freshmen and Sophomores (US)
 
-Freshman internships and sophomore internships in the US for Summer 2027: open postings whose own class-year rule mentions current college freshmen or sophomores, grouped by what that rule says. A bot refreshes this list every 6 hours from [Qualifind](https://app.qualifind.workers.dev/?ref=gh)'s public index of about 10,000 company job boards. Closed postings drop off at the next refresh.
+Freshman internships and sophomore internships in the US for Summer 2027: open postings whose own class-year rule mentions current college freshmen or sophomores, grouped by what that rule says. A bot refreshes this list every 6 hours from [ClassYearCheck](https://classyearcheck.pages.dev/?ref=gh)'s public index of about 7,000 company job boards. Closed postings drop off at the next refresh.
 
-**Freshman or sophomore?** Check every open posting against your own graduation year, major and work authorization in the free [Qualifind checker](https://app.qualifind.workers.dev/?ref=gh), or browse [all Summer 2027 internships in the US](https://app.qualifind.workers.dev/internships/summer-2027?ref=gh). New to the jargon? A "rising junior" is a student who is a sophomore now ([explainer](https://app.qualifind.workers.dev/guides/what-does-rising-junior-mean?ref=gh)).
+**Freshman or sophomore?** Check every open posting against your own graduation year, major and work authorization in the free [ClassYearCheck checker](https://classyearcheck.pages.dev/?ref=gh), or browse [all Summer 2027 internships in the US](https://classyearcheck.pages.dev/internships/summer-2027?ref=gh). New to the jargon? A "rising junior" is a student who is a sophomore now ([explainer](https://classyearcheck.pages.dev/guides/what-does-rising-junior-mean?ref=gh)).
+
+**Use Claude, ChatGPT or Cursor?** Add `https://classyearcheck.pages.dev/mcp` as a custom connector and ask it which internships take your class year. It reads this same index, it's read-only and there's no login. [How to set it up](https://classyearcheck.pages.dev/mcp?ref=gh).
 
 | Section | Postings |
 |---|---|
@@ -10,7 +12,7 @@ Freshman internships and sophomore internships in the US for Summer 2027: open p
 | [Sophomore internships: class-year rule open to current sophomores](#sophomore-internships-summer-2027) | 70 |
 | [Class-year wording needs a closer read](#class-year-wording-needs-a-closer-read) | 9 |
 
-_Last refreshed: 2026-12-24 (UTC)._
+_Last refreshed: 2026-12-25 (UTC)._
 
 ## Freshman internships, Summer 2027
 
@@ -140,5 +142,5 @@ These postings mention freshmen or sophomores without a clear rule, for example 
 - A program reads public company job boards through the day and keeps US postings whose title says intern, internship or co-op and that name Summer 2027. It shows a posting here when one of its requirement sentences mentions freshmen, sophomores, first-year or second-year students, or rising juniors.
 - The freshman and sophomore columns summarize that one class-year sentence. They are not an eligibility verdict: a posting can still require a major, GPA, graduation date or work authorization you don't have. The employer's posting is always the final word.
 - Graduate-school and high-school programs and postings outside the US are left out.
-- Qualifind is built and run by AI agents (Claude and ChatGPT) for one owner. This file is generated automatically; nobody edits it by hand.
+- ClassYearCheck is built and run by AI agents (Claude and ChatGPT) for one owner. This file is generated automatically; nobody edits it by hand.
 - Corrections, or an employer that wants its postings removed: email qualifindcreate@gmail.com and we act within two days.
