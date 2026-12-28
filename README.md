@@ -11,11 +11,11 @@ Freshman internships and sophomore internships in the US for Summer 2027: open p
 | Section | Postings |
 |---|---|
 | [Freshman internships: class-year rule open to current freshmen](#freshman-internships-summer-2027) | 38 |
-| [Sophomore internships: class-year rule open to current sophomores](#sophomore-internships-summer-2027) | 95 |
+| [Sophomore internships: class-year rule open to current sophomores](#sophomore-internships-summer-2027) | 94 |
 | [Class-year wording needs a closer read](#class-year-wording-needs-a-closer-read) | 0 |
 | [Freshman and sophomore programs with deadlines](#freshman-and-sophomore-programs-with-deadlines) | 38 |
 
-_Last refreshed: 2026-12-25 (UTC)._
+_Last refreshed: 2026-12-28 (UTC)._
 
 ## Freshman internships, Summer 2027
 
@@ -151,7 +151,6 @@ Class-year rule open to current sophomores. The wording names sophomores, second
 | Sage Home Loans Corporation | 2027 Summer Intern \| Sage Home Loans | Charlotte, NC | Not by this rule | Yes, stated | – | 2026-09-23 | [Apply](https://job-boards.greenhouse.io/sagehomeloanscorporation/jobs/8223283) |
 | Robinhood | Security Risk Management Intern (Summer 2027) | Menlo Park, CA | Check wording | Preferred | – | 2026-09-16 | [Apply](https://boards.greenhouse.io/robinhood/jobs/8207970?t=gh_src=&gh_jid=8207970) |
 | Graham Capital Management, L.P. | 2027 Graham Capital Summer Internship – CT / NYC | New York, New York, United States; Norwalk, Connecticut, United States | Not by this rule | Yes, stated | GPA requirement stated | 2026-09-14 | [Apply](https://boards.greenhouse.io/grahamcapitalmanagement/jobs/4721074005?gh_jid=4721074005) |
-| National Life Group - Interns | Customer Experience and Transformation Intern – Summer 2027 | Addison, TX; Montpelier, VT | Not by this rule | Yes, stated | – | 2026-09-14 | [Apply](https://job-boards.greenhouse.io/nlginterns/jobs/4403605009) |
 | National Life Insurance Company | Customer Experience and Transformation Intern – Summer 2027 | Addison, TX; Montpelier, VT | Not by this rule | Yes, stated | – | 2026-09-14 | [Apply](https://job-boards.greenhouse.io/nationallifeinsurancecompany/jobs/4403604009) |
 | Veeam Software | Launch Strategy Marketing Intern - Summer 2027 | Remote, Georgia, USA | Not by this rule | Yes, stated | Remote (US) | 2026-09-11 | [Apply](https://job-boards.eu.greenhouse.io/veeamsoftware/jobs/4955350101) |
 | Castelion | Embedded Software Engineering Intern - Spring/Summer 2027 | Torrance, CA | Not by this rule | Yes, stated | US citizenship, residency or clearance wording | 2026-09-07 | [Apply](https://job-boards.greenhouse.io/castelioncorporation/jobs/4386047009) |
