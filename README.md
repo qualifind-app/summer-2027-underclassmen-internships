@@ -10,12 +10,12 @@ Freshman internships and sophomore internships in the US for Summer 2027: open p
 
 | Section | Postings |
 |---|---|
-| [Freshman internships: class-year rule open to current freshmen](#freshman-internships-summer-2027) | 38 |
-| [Sophomore internships: class-year rule open to current sophomores](#sophomore-internships-summer-2027) | 94 |
+| [Freshman internships: class-year rule open to current freshmen](#freshman-internships-summer-2027) | 37 |
+| [Sophomore internships: class-year rule open to current sophomores](#sophomore-internships-summer-2027) | 97 |
 | [Class-year wording needs a closer read](#class-year-wording-needs-a-closer-read) | 0 |
 | [Freshman and sophomore programs with deadlines](#freshman-and-sophomore-programs-with-deadlines) | 38 |
 
-_Last refreshed: 2026-12-28 (UTC)._
+_Last refreshed: 2026-12-29 (UTC)._
 
 ## Freshman internships, Summer 2027
 
@@ -52,7 +52,6 @@ Class-year rule open to current freshmen. The posting's class-year wording names
 | AKS | 2027 AKS Development Services Internship Program | Las Vegas, Nevada, United States; Phoenix, Arizona, United States | Yes, stated | Yes, stated | GPA requirement stated; May be unpaid or for credit | 2026-09-03 | [Apply](https://job-boards.greenhouse.io/aks-internships/jobs/4395443009) |
 | AKS | 2027 AKS Engineering, Surveying, & Inspection Internship Program | Bend, Oregon, United States; Keizer, Oregon, United States; Kent; Kirkland, Washington, United States; Medford, Oregon, United States; Richland, Washington, United States; Tualatin, Oregon, United States; Vancouver, Washington, United States | Yes, stated | Yes, stated | GPA requirement stated; May be unpaid or for credit | 2026-09-03 | [Apply](https://job-boards.greenhouse.io/aks-internships/jobs/4395453009) |
 | AKS | 2027 AKS Environmental Services Internship Program | Las Vegas, Nevada, United States | Yes, stated | Yes, stated | GPA requirement stated; May be unpaid or for credit | 2026-09-03 | [Apply](https://job-boards.greenhouse.io/aks-internships/jobs/4395452009) |
-| AKS | 2027 AKS Geotechnical Engineering Internship Program | Bend, Oregon, United States; Keizer, Oregon, United States; Tualatin, Oregon, United States; Vancouver, Washington, United States | Yes, stated | Yes, stated | GPA requirement stated; May be unpaid or for credit | 2026-09-03 | [Apply](https://job-boards.greenhouse.io/aks-internships/jobs/4395455009) |
 | AKS | 2027 AKS Marketing Internship Program | Tualatin, Oregon, United States; Vancouver, Washington, United States | Yes, stated | Yes, stated | GPA requirement stated; May be unpaid or for credit | 2026-09-03 | [Apply](https://job-boards.greenhouse.io/aks-internships/jobs/4395456009) |
 | AKS | 2027 AKS Mechanical, Electrical, & Plumbing Design (MEP) Internship Program | Medford, Oregon, United States; Tualatin, Oregon, United States | Yes, stated | Yes, stated | GPA requirement stated; May be unpaid or for credit | 2026-09-03 | [Apply](https://job-boards.greenhouse.io/aks-internships/jobs/4395457009) |
 | AKS | 2027 AKS Pre-Construction Internship Program | Las Vegas, Nevada, United States | Yes, stated | Yes, stated | GPA requirement stated; May be unpaid or for credit | 2026-09-03 | [Apply](https://job-boards.greenhouse.io/aks-internships/jobs/4395459009) |
@@ -68,6 +67,10 @@ Class-year rule open to current sophomores. The wording names sophomores, second
 
 | Company | Role | Location | Current freshmen | Current sophomores | Other stated requirements | Posted | Apply |
 |---|---|---|---|---|---|---|---|
+| Cologix | Summer Internship - Billing Financial Systems | Denver, CO | Not by this rule | Yes, stated | – | 2026-12-28 | [Apply](https://jobs.lever.co/cologix/696d61e4-09d0-4d9b-9c95-61728d477b50) |
+| Cologix | Summer Internship - IT Helpdesk | Denver, CO | Not by this rule | Yes, stated | – | 2026-12-28 | [Apply](https://jobs.lever.co/cologix/4a975e22-0aa4-4c90-8fe6-21645f0c2ff6) |
+| Cologix | Summer Internship - IT Project Management / Analyst | Denver, CO | Not by this rule | Yes, stated | – | 2026-12-28 | [Apply](https://jobs.lever.co/cologix/c94dd807-4b22-47bc-af89-5c1403ff4fb5) |
+| Cologix | Summer Internship: Solutions Engineering | Denver, CO | Not by this rule | Yes, stated | – | 2026-12-28 | [Apply](https://jobs.lever.co/cologix/7b42871a-5a97-45da-997e-b42f4e3f1545) |
 | Mitsubishi Motors North America, Inc. | Human Resources Intern | Franklin, TN (Hybrid Position) | Not by this rule | Yes, stated | – | 2026-12-21 | [Apply](https://job-boards.greenhouse.io/mitsubishimotorsna/jobs/5517721008) |
 | Unanet | Solutions Engineer Intern | Remote | Not by this rule | Yes, stated | Remote (US) | 2026-12-21 | [Apply](https://job-boards.greenhouse.io/unanet/jobs/8236367003) |
 | US Conec, Ltd. | Engineering Intern - Summer 2027 | Fort Worth, Texas, United States | Not by this rule | Yes, stated | – | 2026-12-21 | [Apply](https://job-boards.greenhouse.io/usconec/jobs/4561943009) |
@@ -151,7 +154,6 @@ Class-year rule open to current sophomores. The wording names sophomores, second
 | Sage Home Loans Corporation | 2027 Summer Intern \| Sage Home Loans | Charlotte, NC | Not by this rule | Yes, stated | – | 2026-09-23 | [Apply](https://job-boards.greenhouse.io/sagehomeloanscorporation/jobs/8223283) |
 | Robinhood | Security Risk Management Intern (Summer 2027) | Menlo Park, CA | Check wording | Preferred | – | 2026-09-16 | [Apply](https://boards.greenhouse.io/robinhood/jobs/8207970?t=gh_src=&gh_jid=8207970) |
 | Graham Capital Management, L.P. | 2027 Graham Capital Summer Internship – CT / NYC | New York, New York, United States; Norwalk, Connecticut, United States | Not by this rule | Yes, stated | GPA requirement stated | 2026-09-14 | [Apply](https://boards.greenhouse.io/grahamcapitalmanagement/jobs/4721074005?gh_jid=4721074005) |
-| National Life Insurance Company | Customer Experience and Transformation Intern – Summer 2027 | Addison, TX; Montpelier, VT | Not by this rule | Yes, stated | – | 2026-09-14 | [Apply](https://job-boards.greenhouse.io/nationallifeinsurancecompany/jobs/4403604009) |
 | Veeam Software | Launch Strategy Marketing Intern - Summer 2027 | Remote, Georgia, USA | Not by this rule | Yes, stated | Remote (US) | 2026-09-11 | [Apply](https://job-boards.eu.greenhouse.io/veeamsoftware/jobs/4955350101) |
 | Castelion | Embedded Software Engineering Intern - Spring/Summer 2027 | Torrance, CA | Not by this rule | Yes, stated | US citizenship, residency or clearance wording | 2026-09-07 | [Apply](https://job-boards.greenhouse.io/castelioncorporation/jobs/4386047009) |
 | Castelion | Mechanical Engineer Intern (Spring/Summer 2027) | Torrance, CA | Check wording | Preferred | US citizenship, residency or clearance wording | 2026-09-07 | [Apply](https://job-boards.greenhouse.io/castelioncorporation/jobs/4386032009) |
