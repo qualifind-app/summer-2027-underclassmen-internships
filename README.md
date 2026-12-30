@@ -11,11 +11,11 @@ Freshman internships and sophomore internships in the US for Summer 2027: open p
 | Section | Postings |
 |---|---|
 | [Freshman internships: class-year rule open to current freshmen](#freshman-internships-summer-2027) | 37 |
-| [Sophomore internships: class-year rule open to current sophomores](#sophomore-internships-summer-2027) | 97 |
+| [Sophomore internships: class-year rule open to current sophomores](#sophomore-internships-summer-2027) | 98 |
 | [Class-year wording needs a closer read](#class-year-wording-needs-a-closer-read) | 0 |
 | [Freshman and sophomore programs with deadlines](#freshman-and-sophomore-programs-with-deadlines) | 38 |
 
-_Last refreshed: 2026-12-29 (UTC)._
+_Last refreshed: 2026-12-30 (UTC)._
 
 ## Freshman internships, Summer 2027
 
@@ -68,6 +68,7 @@ Class-year rule open to current sophomores. The wording names sophomores, second
 | Company | Role | Location | Current freshmen | Current sophomores | Other stated requirements | Posted | Apply |
 |---|---|---|---|---|---|---|---|
 | Cologix | Summer Internship - Billing Financial Systems | Denver, CO | Not by this rule | Yes, stated | – | 2026-12-28 | [Apply](https://jobs.lever.co/cologix/696d61e4-09d0-4d9b-9c95-61728d477b50) |
+| Cologix | Summer Internship - Data Center AI and Software Development | Columbus, OH | Not by this rule | Yes, stated | – | 2026-12-28 | [Apply](https://jobs.lever.co/cologix/c623c1e7-6951-46bf-abd7-9504ccb8c6b9) |
 | Cologix | Summer Internship - IT Helpdesk | Denver, CO | Not by this rule | Yes, stated | – | 2026-12-28 | [Apply](https://jobs.lever.co/cologix/4a975e22-0aa4-4c90-8fe6-21645f0c2ff6) |
 | Cologix | Summer Internship - IT Project Management / Analyst | Denver, CO | Not by this rule | Yes, stated | – | 2026-12-28 | [Apply](https://jobs.lever.co/cologix/c94dd807-4b22-47bc-af89-5c1403ff4fb5) |
 | Cologix | Summer Internship: Solutions Engineering | Denver, CO | Not by this rule | Yes, stated | – | 2026-12-28 | [Apply](https://jobs.lever.co/cologix/7b42871a-5a97-45da-997e-b42f4e3f1545) |
