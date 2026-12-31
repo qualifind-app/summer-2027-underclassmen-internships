@@ -176,7 +176,7 @@ _None right now._
 
 ## Freshman and sophomore programs with deadlines
 
-Named Summer 2027 internships and research programs that were open when we read their official pages on 2026-12-24. "Freshman now" means your first year is 2026-27. A program leaves this list once its deadline passes. GPA, citizenship and major rules are on [the full page](https://classyearcheck.pages.dev/internships/freshman-sophomore-programs-2027?ref=gh_programs), along with 17 short events and scholarships. Check the official page before you apply, because dates change.
+Named Summer 2027 internships and research programs that were open when we read their official pages on 2026-12-31. "Freshman now" means your first year is 2026-27. A program leaves this list once its deadline passes. GPA, citizenship and major rules are on [the full page](https://classyearcheck.pages.dev/internships/freshman-sophomore-programs-2027?ref=gh_programs), along with 17 short events and scholarships. Check the official page before you apply, because dates change.
 
 ### Internships (17)
 
