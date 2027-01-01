@@ -11,7 +11,7 @@ Freshman internships and sophomore internships in the US for Summer 2027: open p
 | Section | Postings |
 |---|---|
 | [Freshman internships: class-year rule open to current freshmen](#freshman-internships-summer-2027) | 37 |
-| [Sophomore internships: class-year rule open to current sophomores](#sophomore-internships-summer-2027) | 99 |
+| [Sophomore internships: class-year rule open to current sophomores](#sophomore-internships-summer-2027) | 98 |
 | [Class-year wording needs a closer read](#class-year-wording-needs-a-closer-read) | 0 |
 | [Freshman and sophomore programs with deadlines](#freshman-and-sophomore-programs-with-deadlines) | 38 |
 
@@ -121,7 +121,6 @@ Class-year rule open to current sophomores. The wording names sophomores, second
 | Sony Music Entertainment Internship Program (US) | Summer 2027 Sony Music Nashville Marketing & Digital Internship, Nashville, TN - Onsite | United States, Tennessee, Nashville | Check wording | Yes, stated | – | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/sonymusicinternshipsus/jobs/8966955002) |
 | Sony Music Entertainment Internship Program (US) | Summer 2027 Sony Music Nashville Media Internship, Nashville, TN - Onsite | United States, Tennessee, Nashville | Check wording | Yes, stated | – | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/sonymusicinternshipsus/jobs/8966971002) |
 | iCapital | Client Management, Wealth Managers - Summer 2027 Intern | New York, New York, United States | Not by this rule | Yes, stated | – | 2026-11-30 | [Apply](https://job-boards.greenhouse.io/icapitalnetwork/jobs/8956525002) |
-| LA Clippers | 2027 Business Operations Intern - Sustainability | Inglewood, CA | Not by this rule | Yes, stated | – | 2026-11-27 | [Apply](https://www.nba.com/clippers/company/careers/openpositionlaclippers?gh_jid=4732392006) |
 | iCapital | SI and Annuities - Summer 2027 Intern | New York, New York, United States | Not by this rule | Yes, stated | – | 2026-11-24 | [Apply](https://job-boards.greenhouse.io/icapitalnetwork/jobs/8958714002) |
 | Senra Systems | Emerging Talent - Industrial Engineering Intern Summer 2027 | Cypress, California, United States | Not by this rule | Yes, stated | US citizenship, residency or clearance wording | 2026-11-24 | [Apply](https://job-boards.greenhouse.io/senrasystems/jobs/5492275008) |
 | iCapital | Evergreen Private Fund Solutions - Summer 2027 Intern | New York, New York, United States | Not by this rule | Yes, stated | – | 2026-11-23 | [Apply](https://job-boards.greenhouse.io/icapitalnetwork/jobs/8938080002) |
