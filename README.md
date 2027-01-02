@@ -13,9 +13,9 @@ Freshman internships and sophomore internships in the US for Summer 2027: open p
 | [Freshman internships: class-year rule open to current freshmen](#freshman-internships-summer-2027) | 37 |
 | [Sophomore internships: class-year rule open to current sophomores](#sophomore-internships-summer-2027) | 98 |
 | [Class-year wording needs a closer read](#class-year-wording-needs-a-closer-read) | 0 |
-| [Freshman and sophomore programs with deadlines](#freshman-and-sophomore-programs-with-deadlines) | 38 |
+| [Freshman and sophomore programs with deadlines](#freshman-and-sophomore-programs-with-deadlines) | 37 |
 
-_Last refreshed: 2027-01-01 (UTC)._
+_Last refreshed: 2027-01-02 (UTC)._
 
 ## Freshman internships, Summer 2027
 
@@ -198,11 +198,10 @@ Named Summer 2027 internships and research programs that were open when we read 
 | Not stated | Research & Development Scientist/Engineer Intern Summer 2027 - Freshmen, Sophomores, and Juniors | Procter & Gamble | Yes | Yes | Yes | [Details](https://www.pgcareers.com/global/en/job/PGBPGNGLOBALR000157846EXTERNALENGLOBAL) |
 | Not stated | SWE Intern, Autonomy - Rising Freshmen, Sophomores & Juniors | Collaborative Robotics (Cobot) | Yes | Yes | Yes | [Details](https://jobs.ashbyhq.com/cobot/bd9e3402-4d7f-48ad-8ce8-febb81364b56) |
 
-### Summer research programs (21)
+### Summer research programs (20)
 
 | Apply by | Program | Run by | Freshman now | Sophomore now | Paid | Official page |
 |---|---|---|---|---|---|---|
-| January 1, 2027 | Roswell Park College Summer Research Program 2027 | Roswell Park Comprehensive Cancer Center | No | Only some | Yes | [Details](https://www.roswellpark.org/education/high-school-undergrad/college-summer-research-program) |
 | January 10, 2027 | Broad Summer Research Program (BSRP) 2027 | Broad Institute of MIT and Harvard | Yes | Yes | Yes | [Details](https://www.broadinstitute.org/bsrp/broad-summer-research-program-bsrp) |
 | January 10, 2027 | Cancer Research Experience for Undergraduates (CREU) and ACS SURF 2027 | University of Colorado Anschutz Cancer Center | Yes | Yes | Yes | [Details](https://medschool.cuanschutz.edu/colorado-cancer-center/education/undergraduate-education-opportunities/creu-program-resources) |
 | January 13, 2027 | MD Anderson Summer Program in Cancer Research (SPCR) 2027 | UT MD Anderson Cancer Center | Yes | Yes | Yes | [Details](https://www.mdanderson.org/education-training/research-training/early-career-pathway-programs/summer-research-programs/programs/summer-program-in-cancer-research.html) |
